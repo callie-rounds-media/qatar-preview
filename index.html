@@ -216,8 +216,8 @@
   .ig:hover{background:var(--amber);color:var(--ink)}
   @media (max-width:600px){.ig{margin-top:16px;font-size:14px;padding:8px 15px 8px 12px}}
   /* full pictures at every width: frame follows the 3:2 render, never crops it (Callie, 11 Dec) */
-  .shot .frame{height:auto!important;aspect-ratio:3/2;width:100%;max-width:calc(86vh * 1.5);max-width:calc(86svh * 1.5);margin:0 auto}
-  html.st .shot .frame{height:auto!important}
+  .shot .frame{height:min(66.667vw,88vh)!important;height:min(66.667vw,88svh)!important}
+  html.st .shot .frame{height:min(66.667vw,88svh)!important}
 </style>
 </head>
 <body>
