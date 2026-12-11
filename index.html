@@ -215,6 +215,9 @@
   .ig{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 18px 10px 14px;border:1px solid var(--amber);border-radius:999px;color:var(--amber);text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.02em;transition:background .3s,color .3s}
   .ig:hover{background:var(--amber);color:var(--ink)}
   @media (max-width:600px){.ig{margin-top:16px;font-size:14px;padding:8px 15px 8px 12px}}
+  /* full pictures at every width: frame follows the 3:2 render, never crops it (Callie, 11 Dec) */
+  .shot .frame{height:auto!important;aspect-ratio:3/2;width:100%;max-width:calc(86vh * 1.5);max-width:calc(86svh * 1.5);margin:0 auto}
+  html.st .shot .frame{height:auto!important}
 </style>
 </head>
 <body>
@@ -222,7 +225,7 @@
 
 <!-- 01 hero -->
 <section class="slide" id="hero">
-  <div class="frame"><img src="img/hero.jpg" alt="Concept image: Callie on the skid of a helicopter above the bay of Doha with the skyline behind her" fetchpriority="high"><div class="shade"></div><div class="cap">Concept image</div></div>
+  <div class="frame"><img src="img/hero.jpg" alt="Concept image: Callie on the skid of a helicopter above the bay of Doha with the skyline behind her" fetchpriority="high"><div class="shade"></div></div>
   <div class="inner">
     <div class="tag fx"><i></i>A collaboration proposal for Visit Qatar</div>
     <h1><span class="splitw">Qatar,</span> <span class="it">your way.</span></h1>
@@ -244,7 +247,7 @@
       <div class="eyebrow r">Who's asking</div>
       <h2 class="r d1">Hi, I'm <span class="it">Callie.</span></h2>
       <a class="ig r d1" href="https://www.instagram.com/callie.rounds/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg><span>@callie.rounds</span></a>
-      <p class="line r d2">I'm an extreme sports athlete with a passion for filming destinations in conditions most people never get the chance to film in.</p>
+      <p class="line r d2">An extreme sports athlete with a passion for filming destinations in conditions most people never get the chance to film in.</p>
       <div class="stats r d3">
         <div class="stat"><b><span data-count="560" data-suffix="K+">560K+</span></b><span>Combined audience</span></div>
         <div class="stat"><b><span data-count="33" data-suffix="+">33+</span></b><span>Countries filmed in</span></div>
@@ -252,7 +255,7 @@
       </div>
       <p class="with r d4">Worked with <b>DJI · Royal Caribbean · Insta360 · Lexar · Relais &amp; Châteaux</b></p>
     </div>
-    <figure class="real r d2" style="position:relative"><img src="img/portrait-dunes.jpg?v=2" alt="Concept image: Callie Rounds in the dunes" loading="lazy"><div class="cap">Concept image</div></figure>
+    <figure class="real r d2" style="position:relative"><img src="img/portrait-dunes.jpg?v=2" alt="Concept image: Callie Rounds in the dunes" loading="lazy"></figure>
   </div>
 </section>
 
@@ -278,7 +281,7 @@
     <h2 class="r d1">The <span class="it">skydive.</span></h2>
     <p class="line r d2">A skydive over the desert and the coast of Qatar, filmed by our team in the air and on the ground.</p>
   </div>
-  <div class="frame"><img src="img/c1.jpg" alt="Concept image: Callie in freefall above the desert coast of Qatar" loading="lazy"><div class="cover"></div><div class="cap">Concept image</div></div>
+  <div class="frame"><img src="img/c1.jpg" alt="Concept image: Callie in freefall above the desert coast of Qatar" loading="lazy"><div class="cover"></div></div>
 </section>
 
 <section class="slide shot" id="c2">
@@ -287,7 +290,7 @@
     <h2 class="r d1">The desert's <span class="it">own thrills.</span></h2>
     <p class="line r d2">Dune bashing and sandboarding where the desert meets the sea, one of the more extreme experiences Qatar can offer.</p>
   </div>
-  <div class="frame"><img src="img/c2.jpg" alt="Concept image: Callie on a dune crest with a sandboard where the desert meets the sea" loading="lazy"><div class="cover"></div><div class="cap">Concept image</div></div>
+  <div class="frame"><img src="img/c2.jpg" alt="Concept image: Callie on a dune crest with a sandboard where the desert meets the sea" loading="lazy"><div class="cover"></div></div>
 </section>
 
 <section class="slide shot" id="c3">
@@ -296,7 +299,7 @@
     <h2 class="r d1">The Qatar <span class="it">film.</span></h2>
     <p class="line r d2">A short cinematic film of Qatar through an adventurer's eyes, in the spirit of our Jordan film.</p>
   </div>
-  <div class="frame"><img src="img/c3.jpg" alt="Concept image: Callie riding a horse across the desert at golden hour past tall steel sculptures" loading="lazy"><div class="cover"></div><div class="cap">Concept image</div></div>
+  <div class="frame"><img src="img/c3.jpg" alt="Concept image: Callie riding a horse across the desert at golden hour past tall steel sculptures" loading="lazy"><div class="cover"></div></div>
 </section>
 
 <!-- 08 rates -->
